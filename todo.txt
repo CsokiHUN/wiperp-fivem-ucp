@@ -1,0 +1,25 @@
+-UCP Hírek részleg
+    -Tulaj tudjon hírt hozzáadni.
+
+-Karakter Áttekintés
+    -Karakter
+        -Név átírás,
+        -Pénz módosítás
+        -Frakció / Munka módosítás
+
+    -Járművek (csak backend kell)
+        -Adott jármű törlése
+        -Összes jármű törlése
+
+    -Item
+        -Item adása
+        -Adott item törlése
+        -Összes Item Törlése
+
+-IC névváltási kérelem
+    -Kérelem nyitás,
+    -Admin elfogadás / elutasítás
+
+--Későbbbi UPDATE
+-Email cím hozzáadása a felhasználóhoz
+    -Email értesítő küldése
